@@ -1,14 +1,14 @@
-#Commands
+# Commands
 
-###Note:
+### Note:
 These commands are for versions _before_ MC 1.1.0 For newer versions, see [here](https://github.com/skmedix/HideNames/wiki/Commands).
-##Non-OP
+## Non-OP
 * /name status – Show the current state of your name
 * /name toggle – Toggles the state of your name
 * /name hide – Hides your name
 * /name show – Shows your name
 
-##OP
+## OP
 All those shown above, plus:
 * /name all [on/off] – Sets all connected players names to be shown or hidden, respectively.
 * /name default [on/off] – Sets the default state for players logging in to this server. ("on" by default)
@@ -17,5 +17,5 @@ All those shown above, plus:
 * /name saveOfflinePlayers [true/false] – Whether or not to save players state when they disconnect from the server. Useful for large networks.
 
 
-###Note:
+### Note:
 "On", "show", and "visible" are all considered to be the same thing when entering commands. Likewise, "off", "hide" and "hidden" are also synonyms.
